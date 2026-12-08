@@ -21,8 +21,11 @@
   en: fb79cb7d59bc01af
   zh: 5f6202d8b0b62d7d
 /deepseek-ai-dsh-client-ui-sidebar-browser/use-this-package/minimal-configuration:
-  en: abf28ea63777e2a8
-  zh: 1b68bdf5729de71e
+  en: 92616092d5727225
+  zh: b5ac04783d6fe033
+/deepseek-ai-dsh-client-ui-sidebar-browser/use-this-package/persistent-storage-for-desktop-plugin-views:
+  en: 7fdb80b21a0d6b17
+  zh: 0193e5eff8faa90f
 /deepseek-ai-dsh-client-ui-sidebar-browser/understand-the-implementation:
   en: 42b15ac6321706aa
   zh: e15901d8462ec7c7
@@ -45,8 +48,8 @@
   en: e17a5fd3d5405745
   zh: db957a16dddce770
 /deepseek-ai-dsh-client-ui-sidebar-browser/known-limitations-and-deferred-work:
-  en: 307604babbe74f38
-  zh: 7d7a5aa4b99964d0
+  en: 299aad736575985b
+  zh: ba7f0a8930794d05
 /deepseek-ai-dsh-client-ui-sidebar-browser/known-limitations-and-deferred-work/dev-note:
   en: e67f633dc6fe7773
   zh: e88aeb617ffb74ea
